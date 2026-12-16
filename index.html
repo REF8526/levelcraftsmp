@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LevelCraftSMP | Survival Semi-Anárquico</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PANTALLA DE BIENVENIDA AL ENTRAR -->
+    <div id="welcome-screen" class="welcome-overlay">
+        <div class="welcome-box">
+            <img src="logo.png" alt="LevelCraftSMP Logo" class="welcome-logo">
+            <span class="welcome-tag">SURVIVAL SEMI-ANÁRQUICO</span>
+            <h2 class="pixel-title">¡BIENVENIDO A LEVELCRAFTSMP!</h2>
+            <p class="welcome-sub">Java &amp; Bedrock &bull; Sin límites innecesarios</p>
+            <button class="mc-btn mc-btn-blue" onclick="cerrarBienvenida()">
+                ENTRAR A LA WEB &gt;
+            </button>
+        </div>
+    </div>
+
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="logo.png" alt="Logo LevelCraftSMP" class="nav-logo">
+                <span class="pixel-text">LEVELCRAFTSMP</span>
+            </div>
+            <div class="nav-actions">
+                <a href="http://dsc.gg/levelcraftsmp" target="_blank" class="mc-btn mc-btn-outline">
+                    DISCORD &gt;
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="hero-section">
+        <div class="hero-logo-container">
+            <img src="logo.png" alt="LevelCraftSMP Logo" class="main-logo">
+        </div>
+
+        <div class="hero-card">
+            <div class="status-badge">
+                <span class="status-dot" id="status-dot"></span>
+                <span id="status-text">Verificando estado del servidor...</span>
+            </div>
+
+            <h1 class="pixel-title">¡Únete a LevelCraftSMP hoy mismo!</h1>
+            
+            <p class="hero-desc">
+                Un servidor <strong>Survival Semi-Anárquico</strong> multiplataforma (Java &amp; Bedrock). 
+                Construye tu base, forma alianzas, saquea y sobrevive sin límites innecesarios.
+            </p>
+
+            <!-- CAJA DE IPS Y BOTONES DE CONEXIÓN -->
+            <div class="connection-grid">
+                
+                <!-- OPCIÓN JAVA -->
+                <div class="platform-box">
+                    <span class="platform-tag">JAVA EDITION</span>
+                    <code class="ip-display" id="java-ip">51.159.221.195:14795</code>
+                    <button class="mc-btn mc-btn-blue" onclick="copiarTexto('51.159.221.195:14795', 'IP de Java')">
+                        COPIAR IP JAVA &gt;
+                    </button>
+                </div>
+
+                <!-- OPCIÓN BEDROCK -->
+                <div class="platform-box">
+                    <span class="platform-tag">BEDROCK EDITION</span>
+                    <div class="bedrock-details">
+                        <span>IP: <code id="bedrock-ip">51.159.221.195</code></span>
+                        <span>Puerto: <code id="bedrock-port">14800</code></span>
+                    </div>
+                    <a href="minecraft://?addExternalServer=LevelCraftSMP|51.159.221.195:14800" class="mc-btn mc-btn-cyan">
+                        AGREGAR Y ABRIR MC &gt;
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE DETALLES DEL SERVIDOR -->
+    <section class="features-section">
+        <h2 class="section-heading pixel-text">DETALLES DEL SERVIDOR</h2>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3 class="pixel-sub">SEMI-ANÁRQUICO</h3>
+                <p>Libertad total para raidear, hacer PvP y crear tu propia historia. Solo prohibimos hacks o cheats que arruinen la experiencia.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3 class="pixel-sub">CROSSPLAY TOTAL</h3>
+                <p>Juega desde PC (Java) o desde celular, consola y Windows (Bedrock) en el mismo mundo en tiempo real.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3 class="pixel-sub">SPAWN Y CRATES</h3>
+                <p>Visita el lobby principal para abrir recompensas, revisar los rankings de jugadores y comerciar de forma segura.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <p><strong>LevelCraftSMP</strong> &copy; 2026</p>
+        <a href="http://dsc.gg/levelcraftsmp" target="_blank" class="footer-link">Únete a nuestro Discord oficial</a>
+    </footer>
+
+    <!-- NOTIFICACIÓN FLOTANTE AL COPIAR -->
+    <div id="toast" class="toast">¡Copiado al portapapeles!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
